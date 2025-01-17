@@ -24,7 +24,7 @@ L'objectif est de créer un site web proposant plusieurs mini-jeux. L'applicatio
 ### Pour chaque mini-jeu
 - Tableau des meilleurs scores adaptés selon le mini-jeu.
 - Meilleur score sauvegardé pour chaque utilisateur.
-- Graphiques de progression du joueur en fonction des anciens scores.
+- Graphique de progression du joueur en fonction des anciens scores.
 ### Mini-jeux de base
 - Memory, pleins de carte à regrouper par paires, le but étant de toutes les regrouper avec le moins de tentatives.
 - Jeu de reflex, plusieurs cercles qui s'allumeront au hasard avec pour but de cliquer le plus vite dessus
