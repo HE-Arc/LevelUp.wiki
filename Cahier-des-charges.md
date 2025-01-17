@@ -7,6 +7,7 @@ L'objectif est de créer un site web proposant plusieurs mini-jeux. L'applicatio
 ## Technologies
 - Django
 - Vuejs
+- Quasar
 - Phaser pour certains jeux
 - HTML/CSS/Javascript
 - Base de données SQL
