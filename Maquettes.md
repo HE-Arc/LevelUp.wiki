@@ -1,4 +1,3 @@
-# Maquettes
 ## Login
 ![login](https://github.com/user-attachments/assets/0e8c8843-9bb3-4edc-acfe-78fffa4f012e)
 
